@@ -7,7 +7,7 @@ cask "flipdue" do
   desc "Tactile desk-calendar subscription & renewal tracker"
   homepage "https://flipdue.xyz"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Flipdue.app"
 
